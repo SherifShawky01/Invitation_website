@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="دعوة زفاف سينمائية">
+  <title>دعوة زفاف</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Lateef:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/site-config.js"></script>
+  <script defer src="js/script.js"></script>
+</head>
+<body class="is-locked">
+  <div id="opening" class="opening" role="button" tabindex="0" aria-label="اضغط لفتح الدعوة">
+    <video id="opening-video" muted playsinline preload="auto"></video>
+    <div class="opening-shade"></div>
+    <div class="opening-prompt"><span>اضغط لفتح الدعوة</span><small>Click to open</small></div>
+  </div>
+  <main>
+    <section class="hero">
+      <img data-media="hero" alt="إطار دعوة الزفاف">
+      <div class="hero-veil"></div>
+      <div class="hero-copy reveal is-visible">
+        <h1 data-field="coupleName"></h1>
+        <p data-field="blessing"></p>
+        <p data-field="displayDate"></p>
+      </div>
+    </section>
+    <div class="divider" aria-hidden="true">◆</div>
+    <section class="section center reveal" aria-labelledby="countdown-title">
+      <p class="eyebrow">العد التنازلي</p><h2 id="countdown-title">حتى نقول «نعم»</h2>
+      <div id="countdown" class="countdown" aria-live="polite">
+        <div><b data-count="days">00</b><span>أيام</span></div><div><b data-count="hours">00</b><span>ساعات</span></div>
+        <div><b data-count="minutes">00</b><span>دقائق</span></div><div><b data-count="seconds">00</b><span>ثوانٍ</span></div>
+      </div>
+    </section>
+    <div class="divider" aria-hidden="true">◆</div>
+    <section class="section narrow center reveal">
+      <p class="eyebrow">قصتنا</p><h2>كيف بدأت الحكاية</h2><p class="body" data-field="story"></p><p class="signature" data-field="coupleName"></p>
+    </section>
+    <div class="divider" aria-hidden="true">◆</div>
+    <section class="section narrow reveal">
+      <div class="center"><p class="eyebrow">الحفل</p><h2>برنامج اليوم</h2></div>
+      <div class="timeline" data-schedule></div>
+    </section>
+    <div class="divider" aria-hidden="true">◆</div>
+    <section class="section center venue reveal">
+      <p class="eyebrow">المكان</p><h2 data-field="venueName"></h2><img data-media="venue" alt="رسم توضيحي لمكان الحفل">
+      <p class="body"><span data-field="venueText"></span><br><span data-field="displayDate"></span></p>
+      <a class="button" data-link="map" target="_blank" rel="noopener noreferrer">Location</a>
+    </section>
+    <div class="divider" aria-hidden="true">◆</div>
+    <section class="section gallery-section reveal">
+      <div class="center"><p class="eyebrow">لحظات</p><h2>بعض ذكرياتنا</h2></div><div class="gallery" data-gallery></div>
+    </section>
+    <footer class="section center reveal"><p class="signature large" data-field="coupleName"></p><p class="eyebrow" data-field="displayDate"></p><p class="body">«اللهم بارك لنا وبارك علينا واجمع بيننا في خير»</p></footer>
+  </main>
+  <audio id="background-music" loop preload="auto"></audio>
+  <button id="music-toggle" class="music-toggle" type="button" aria-label="إيقاف الموسيقى" title="تشغيل أو إيقاف الموسيقى">♪</button>
+</body>
+</html>
