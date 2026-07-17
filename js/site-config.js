@@ -6,7 +6,7 @@ window.SITE_CONFIG = {
   story: "بدأت بنظرة هادئة وسط زحام المكان، ثم حديث طال حتى خفتت الأضواء. مرّت الأيام وكبرت الحكاية، وما زلنا نختار بعضنا بكل حب. ويشرفنا أن تكونوا معنا في أجمل بداية لعمرنا.",
   venueName: "العجمي أبو يوسف",
   venueText: "يسرّنا حضوركم في ليلة لا تُنسى.",
-  mapUrl: "https://www.google.com/maps/search/?api=1&query=31.189270,29.896910",
+  mapUrl: "https://www.google.com/maps?q=31.10051918029785,29.748157501220703&z=17&hl=en",
   media: { hero: "assets/images/hero-frame.png", venue: "assets/images/venue-sketch.png", audio: "assets/audio/background-music.mp3", openingVideo: "assets/video/opening.mp4" },
   schedule: [
     { time: "٧:٥٦ م", title: "صلاة المغرب", note: "" },
